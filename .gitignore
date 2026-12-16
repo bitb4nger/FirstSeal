@@ -1,0 +1,4 @@
+__pycache__/
+*.pbm
+save.bin
+build/
